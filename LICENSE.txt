@@ -1,0 +1,12 @@
+GONZVLO one - Personal Use License
+(c) 2026 GONZVLO. All rights reserved.
+
+You may install and use this font, free of charge, for personal and non-commercial projects.
+
+You may not, without prior written permission from the author:
+- use it in commercial work (anything you or your client earns money from);
+- sell, redistribute or re-upload the font files;
+- modify the font or create derivative fonts from it.
+
+To share the font, share the link to this repository.
+The font is provided "as is", without warranty of any kind.
